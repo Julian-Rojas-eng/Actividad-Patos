@@ -4,10 +4,6 @@
  */
 package QuackBehavior;
 
-/**
- *
- * @author Estudiantes
- */
-public class QuackBehavior {
-    
+public interface QuackBehavior { 
+    void quack(); 
 }

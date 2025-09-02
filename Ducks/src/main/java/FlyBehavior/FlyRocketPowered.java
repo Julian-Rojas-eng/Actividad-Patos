@@ -4,10 +4,11 @@
  */
 package FlyBehavior;
 
-/**
- *
- * @author Estudiantes
- */
-public class FlyRocketPowered {
+public class FlyRocketPowered implements FlyBehavior {
     
+    @Override 
+    
+    public void fly() { 
+        System.out.println("¡Fiuuum! Flying with a rocket");
+    }
 }

@@ -4,10 +4,17 @@
  */
 package Duck;
 
-/**
- *
- * @author Estudiantes
- */
-public class RubberDuck {
-    
+import FlyBehavior.FlyNoWay;
+import QuackBehavior.Squeak;
+
+public class RubberDuck extends Duck {
+    public RubberDuck() {
+        this.flyBehavior = new FlyNoWay();   
+        this.quackBehavior = new Squeak();   
+    }
+
+    @Override
+    public void display() {
+        System.out.println("Im a Rubber Duck.");
+    }
 }

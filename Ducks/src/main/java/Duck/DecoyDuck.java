@@ -4,10 +4,16 @@
  */
 package Duck;
 
-/**
- *
- * @author Estudiantes
- */
-public class DecoyDuck {
+import FlyBehavior.FlyNoWay;
+import QuackBehavior.Mute;
+
+public class DecoyDuck extends Duck {
     
+    public DecoyDuck() {
+        this.flyBehavior = new FlyNoWay();
+        this.quackBehavior = new Mute();
+    }
+    @Override public void display() {
+        System.out.println("I'm a Decoy Duck.");
+    }
 }

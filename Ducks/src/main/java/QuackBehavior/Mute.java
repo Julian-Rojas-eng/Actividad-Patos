@@ -4,10 +4,11 @@
  */
 package QuackBehavior;
 
-/**
- *
- * @author Estudiantes
- */
-public class Mute {
+public class Mute implements QuackBehavior {
     
+    @Override 
+    
+    public void quack() { 
+       System.out.println("(Silence)"); 
+    }
 }

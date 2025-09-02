@@ -4,12 +4,8 @@
  */
 package FlyBehavior;
 
-/**
- *
- * @author Estudiantes
- */
-public interface FlyBehavior {
-    
-    
-    
+public interface FlyBehavior { 
+    void fly(); 
 }
+    
+

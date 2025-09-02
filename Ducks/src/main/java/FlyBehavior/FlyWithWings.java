@@ -4,10 +4,11 @@
  */
 package FlyBehavior;
 
-/**
- *
- * @author Estudiantes
- */
-public class FlyWithWings {
+public class FlyWithWings implements FlyBehavior {
     
+    @Override 
+    
+    public void fly() {
+       System.out.println("Flying with wings");
+    }
 }
